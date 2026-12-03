@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+zookeeper/
+dados/
+recurso/
+apache-zookeeper-*.tar.gz*
+ROTEIRO_VIDEO.md
